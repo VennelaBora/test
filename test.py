@@ -10,4 +10,9 @@ def double(a):
 twice = double(5)
 print(twice)
 
+def mul(a,b):
+    return a*b
+multi = mul(5,10)
+print(multi)
+
 print("completed")
