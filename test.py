@@ -9,3 +9,5 @@ def double(a):
 
 twice = double(5)
 print(twice)
+
+print("completed")
