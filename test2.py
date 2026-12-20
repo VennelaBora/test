@@ -4,4 +4,4 @@ def power(a,b):
 square = power(10,2)
 
 def test():
-    return ""
+    return "AI"
